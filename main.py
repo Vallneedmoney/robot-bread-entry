@@ -85,7 +85,7 @@ def main():
     width, height = check_artwork(data)
     destination = write_output(data)
     digest = hashlib.sha256(data).hexdigest()
-    print("wrote %s (%dx%d, %d bytes)" % (destination, width, height, len(data)))
+    print("robot bread ready: %s (%dx%d, %d bytes)" % (destination, width, height, len(data)))
     print("sha256 " + digest)
     return 0
 
