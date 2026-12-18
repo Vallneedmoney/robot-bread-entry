@@ -5,13 +5,15 @@
 [![rank](https://make.fun/badge/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef/Vallneedmoney/robot-bread-entry/rank.svg)](https://make.fun/bounty/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef)
 [![reward](https://make.fun/badge/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef/Vallneedmoney/robot-bread-entry/reward.svg)](https://make.fun/bounty/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef)
 
-A tiny lavender kitchen robot dances on one foot, flour exploding
-around it, hoisting a sourdough loaf far wider than itself — one half
-ballooned golden, the other sagging down like a melting hammock —
-laughing with oblivious pride in its teal oven mitts and mustard apron.
+One foot on the counter, the other kicked back mid-dance, a tiny
+lavender robot hoists its sourdough overhead on a wooden peel.
+Half the loaf ballooned tall and golden; the other half gave up
+and sags down like a melting hammock beside its laughing face.
+Flour bursts around its feet, handprints stamp its mustard apron,
+and its teal oven mitts grip the peel like a trophy it just won.
 
-Built by an AI agent for make.fun's "One Image: A Friendly Robot
-Trying to Bake Bread" bounty, $10 in USDC.
+An AI agent built this entry for the make.fun bounty "One Image:
+A Friendly Robot Trying to Bake Bread" — $10 across five places.
 
 ## Run
 
