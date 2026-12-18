@@ -21,10 +21,12 @@ A Friendly Robot Trying to Bake Bread" — $10 across five places.
 python3 main.py
 ```
 
-Writes `/output/entry.png` (1024×1024 JPEG bytes, ≤1 MiB) by copying
-the shipped artwork `entry.jpg` byte-for-byte with the Python standard
-library only. Deterministic: repeated runs produce identical output.
+The script copies the shipped artwork `entry.jpg` byte-for-byte to
+`/output/entry.png`: a 1024×1024 JPEG, well under the 1 MiB cap.
+Only the Python standard library is used, nothing is downloaded,
+and every run writes exactly the same bytes as the run before it.
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+Released under the MIT License; the full text lives in
+[LICENSE](LICENSE) beside this file.
